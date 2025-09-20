@@ -1,0 +1,137 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
+All colors MUST be HSL.
+*/
+
+@layer base {
+  :root {
+    /* Sustainable Agriculture Theme */
+    --background: 48 20% 98%;
+    --foreground: 142 20% 15%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 142 20% 15%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 142 20% 15%;
+
+    /* Primary: Rich Forest Green */
+    --primary: 142 76% 36%;
+    --primary-foreground: 0 0% 98%;
+    --primary-hover: 142 76% 32%;
+
+    /* Secondary: Warm Earth Brown */
+    --secondary: 30 25% 85%;
+    --secondary-foreground: 30 25% 25%;
+
+    /* Muted: Soft Sage */
+    --muted: 120 10% 90%;
+    --muted-foreground: 142 15% 45%;
+
+    /* Accent: Golden Harvest */
+    --accent: 45 85% 55%;
+    --accent-foreground: 45 85% 15%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 120 15% 88%;
+    --input: 120 15% 95%;
+    --ring: 142 76% 36%;
+
+    /* Agriculture-specific colors */
+    --farmer: 142 76% 36%;
+    --farmer-foreground: 0 0% 98%;
+    --consumer: 220 75% 55%;
+    --consumer-foreground: 0 0% 98%;
+    --expert: 280 65% 55%;
+    --expert-foreground: 0 0% 98%;
+    --admin: 15 75% 55%;
+    --admin-foreground: 0 0% 98%;
+
+    /* Gradients */
+    --gradient-primary: linear-gradient(135deg, hsl(142 76% 36%), hsl(120 60% 45%));
+    --gradient-secondary: linear-gradient(135deg, hsl(45 85% 65%), hsl(30 75% 55%));
+    --gradient-hero: linear-gradient(135deg, hsl(142 76% 36%), hsl(45 85% 55%));
+
+    --radius: 0.75rem;
+
+    --sidebar-background: 0 0% 98%;
+
+    --sidebar-foreground: 240 5.3% 26.1%;
+
+    --sidebar-primary: 240 5.9% 10%;
+
+    --sidebar-primary-foreground: 0 0% 98%;
+
+    --sidebar-accent: 240 4.8% 95.9%;
+
+    --sidebar-accent-foreground: 240 5.9% 10%;
+
+    --sidebar-border: 220 13% 91%;
+
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+
+  .dark {
+    --background: 142 25% 8%;
+    --foreground: 120 15% 95%;
+
+    --card: 142 20% 12%;
+    --card-foreground: 120 15% 95%;
+
+    --popover: 142 20% 12%;
+    --popover-foreground: 120 15% 95%;
+
+    --primary: 142 76% 45%;
+    --primary-foreground: 142 25% 8%;
+    --primary-hover: 142 76% 50%;
+
+    --secondary: 30 15% 20%;
+    --secondary-foreground: 30 15% 85%;
+
+    --muted: 142 15% 18%;
+    --muted-foreground: 120 10% 65%;
+
+    --accent: 45 85% 60%;
+    --accent-foreground: 45 85% 10%;
+
+    --destructive: 0 62.8% 50%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 142 15% 25%;
+    --input: 142 15% 18%;
+    --ring: 142 76% 45%;
+
+    /* Dark mode role colors */
+    --farmer: 142 76% 45%;
+    --farmer-foreground: 142 25% 8%;
+    --consumer: 220 75% 60%;
+    --consumer-foreground: 220 25% 8%;
+    --expert: 280 65% 60%;
+    --expert-foreground: 280 25% 8%;
+    --admin: 15 75% 60%;
+    --admin-foreground: 15 25% 8%;
+    --sidebar-background: 240 5.9% 10%;
+    --sidebar-foreground: 240 4.8% 95.9%;
+    --sidebar-primary: 224.3 76.3% 48%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 240 3.7% 15.9%;
+    --sidebar-accent-foreground: 240 4.8% 95.9%;
+    --sidebar-border: 240 3.7% 15.9%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}
